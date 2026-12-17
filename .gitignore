@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+dist/
+.env
+.env.local
+.venv/
+ml/data/*.json
+ml/data/*.inp
+ml/data/*.rpt
+ml/data/*.bin
+__pycache__/
+*.pyc
+.DS_Store
